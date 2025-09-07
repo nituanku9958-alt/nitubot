@@ -7,10 +7,9 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, Con
 import google.generativeai as genai
 
 load_dotenv()  # safe to keep for local testing; Render uses env vars
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "models/text-bison-001")
-ALLOWED_CHAT_ID = os.getenv("TELEGRAM_ALLOWED_CHAT_ID")  # optional safety
+TELEGRAM_TOKEN = os.getenv("8489357662:AAEvlfAGxkna6RlyNr8vcLXMzNGoqx4w3ks")
+GEMINI_API_KEY = os.getenv("AIzaSyCqqMW193V4xBHL2zp-hOfv_umOZRsAVEY")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-1.5-flash")
 
 if not TELEGRAM_TOKEN or not GEMINI_API_KEY:
     raise SystemExit("Set TELEGRAM_TOKEN and GEMINI_API_KEY in environment variables")
@@ -69,3 +68,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
